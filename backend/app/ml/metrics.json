@@ -1,0 +1,50 @@
+{
+  "selected_model": "gradient_boosting",
+  "trained_at": "2026-12-19T02:55:14.479486Z",
+  "dataset": {
+    "name": "TECHNOVA synthetic vitals (fallback)",
+    "rows": 12000,
+    "positive_rate": 0.254,
+    "test_rows": 3000,
+    "path": "datasets/synthetic_vitals.csv"
+  },
+  "models": {
+    "logistic_regression": {
+      "precision": 0.8288,
+      "recall": 0.882,
+      "f1": 0.8546,
+      "roc_auc": 0.9714,
+      "confusion_matrix": {
+        "tn": 2098,
+        "fp": 139,
+        "fn": 90,
+        "tp": 673
+      }
+    },
+    "random_forest": {
+      "precision": 0.8837,
+      "recall": 0.886,
+      "f1": 0.8848,
+      "roc_auc": 0.9749,
+      "confusion_matrix": {
+        "tn": 2148,
+        "fp": 89,
+        "fn": 87,
+        "tp": 676
+      }
+    },
+    "gradient_boosting": {
+      "precision": 0.9567,
+      "recall": 0.8401,
+      "f1": 0.8946,
+      "roc_auc": 0.9791,
+      "confusion_matrix": {
+        "tn": 2208,
+        "fp": 29,
+        "fn": 122,
+        "tp": 641
+      }
+    }
+  },
+  "caveat": "Metrics describe how well the model separates SYNTHETIC generator cohorts on a held-out synthetic split. They say nothing about clinical accuracy. The label is not a clinical triage label."
+}
